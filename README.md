@@ -60,24 +60,6 @@ Players with the most "Player of the Match" awards
 
 Trends in match outcomes over seasons
 
-▶️ Getting Started
-
-Clone the Repository
-
-git clone https://github.com/your-username/IPL-Data-Analysis-EDA.git
-
-
-Navigate to the Project Folder
-
-cd IPL-Data-Analysis-EDA
-
-
-Run Jupyter Notebook
-
-jupyter notebook
-
-
-Open Copy_of_Day27_B5_1030_batch.ipynb and execute the cells.
 
 📈 Future Enhancements
 
